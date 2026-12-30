@@ -11,5 +11,4 @@
 - Domaine glsi.lan au lieu de glsi.local.
 - Noms des machines à harmoniser.
 - SSH, RDP, VNC et noVNC écoutent sur toutes les cartes de srv.
-- Kali : mDNS passe avant le DNS pour les noms en .local.
 - Windows n'est pas encore client DHCP du laboratoire.
