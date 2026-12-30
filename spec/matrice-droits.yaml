@@ -1,0 +1,10 @@
+# spec/matrice-droits.yaml
+groupes: [glsi, direction, stagiaires]
+utilisateurs:
+  bouki: { groupes: [glsi] }
+  toto:  { groupes: [stagiaires] }
+  dg:    { groupes: [glsi, direction] }
+partages:
+  projets:   { path: /srv/samba/projets,   ecriture: [glsi],      lecture: [stagiaires] }
+  direction: { path: /srv/samba/direction, ecriture: [direction], lecture: [], chiffrement: true }
+  homes:     { type: homes }

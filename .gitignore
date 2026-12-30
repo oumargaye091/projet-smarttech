@@ -1,0 +1,6 @@
+*.pcap
+*.cred
+*.env
+*secret*
+__pycache__/
+.pytest_cache/
