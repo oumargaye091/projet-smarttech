@@ -1,0 +1,78 @@
+== Système ==
+ Static hostname: worstation
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: c61c0c2603224e0ca421ac95320da1d6
+         Boot ID: a6c47e7473e445f2aed7d668a9dfe8ee
+    Product UUID: cef1b1b4-9fbc-5a4a-812b-0a00c1af9eb6
+  Virtualization: oracle
+Operating System: Debian GNU/Linux 13 (trixie)
+          Kernel: Linux 6.12.107+deb13-amd64
+    Architecture: x86-64
+ Hardware Vendor: innotek GmbH
+  Hardware Model: VirtualBox
+ Hardware Serial: VirtualBox-b4b1f1ce-bc9f-4a5a-812b-0a00c1af9eb6
+Firmware Version: VirtualBox
+   Firmware Date: Fri 2006-12-01
+    Firmware Age: 20y 4w 1d
+== Réseau ==
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             192.168.1.5/24 fe80::a00:27ff:feac:b360/64 
+enp0s8           UP             192.168.56.10/24 fe80::a00:27ff:fe3c:3812/64 
+default via 192.168.1.1 dev enp0s3 
+192.168.1.0/24 dev enp0s3 proto kernel scope link src 192.168.1.5 
+192.168.56.0/24 dev enp0s8 proto kernel scope link src 192.168.56.10 
+domain home
+search home
+nameserver 192.168.1.1
+== Services ==
+kea-dhcp4-server: active
+named: active
+ssh: active
+xrdp: active
+vnc-smarttech: active
+novnc-smarttech: active
+smbd: active
+== Ports ==
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                               
+udp   UNCONN 0      0            0.0.0.0:52517      0.0.0.0:*    users:(("avahi-daemon",pid=694,fd=14))                                               
+udp   UNCONN 0      0      192.168.56.10:53         0.0.0.0:*    users:(("named",pid=944,fd=25))                                                      
+udp   UNCONN 0      0      192.168.56.10:53         0.0.0.0:*    users:(("named",pid=944,fd=24))                                                      
+udp   UNCONN 0      0          127.0.0.1:53         0.0.0.0:*    users:(("named",pid=944,fd=19))                                                      
+udp   UNCONN 0      0          127.0.0.1:53         0.0.0.0:*    users:(("named",pid=944,fd=18))                                                      
+udp   UNCONN 0      0      192.168.56.10:67         0.0.0.0:*    users:(("kea-dhcp4",pid=942,fd=12))                                                  
+udp   UNCONN 0      0            0.0.0.0:68         0.0.0.0:*    users:(("dhclient",pid=818,fd=7))                                                    
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*    users:(("avahi-daemon",pid=694,fd=12))                                               
+udp   UNCONN 0      0               [::]:49624         [::]:*    users:(("avahi-daemon",pid=694,fd=15))                                               
+udp   UNCONN 0      0               [::]:5353          [::]:*    users:(("avahi-daemon",pid=694,fd=13))                                               
+tcp   LISTEN 0      10         127.0.0.1:53         0.0.0.0:*    users:(("named",pid=944,fd=22))                                                      
+tcp   LISTEN 0      10         127.0.0.1:53         0.0.0.0:*    users:(("named",pid=944,fd=20))                                                      
+tcp   LISTEN 0      50         127.0.0.1:445        0.0.0.0:*    users:(("smbd",pid=1161,fd=30))                                                      
+tcp   LISTEN 0      4096       127.0.0.1:631        0.0.0.0:*    users:(("cupsd",pid=3196,fd=7))                                                      
+tcp   LISTEN 0      10     192.168.56.10:53         0.0.0.0:*    users:(("named",pid=944,fd=27))                                                      
+tcp   LISTEN 0      10     192.168.56.10:53         0.0.0.0:*    users:(("named",pid=944,fd=26))                                                      
+tcp   LISTEN 0      5          127.0.0.1:953        0.0.0.0:*    users:(("named",pid=944,fd=29))                                                      
+tcp   LISTEN 0      50     192.168.56.10:445        0.0.0.0:*    users:(("smbd",pid=1161,fd=29))                                                      
+tcp   LISTEN 0      5            0.0.0.0:5902       0.0.0.0:*    users:(("Xtigervnc",pid=1118,fd=9))                                                  
+tcp   LISTEN 0      100          0.0.0.0:6080       0.0.0.0:*    users:(("websockify",pid=1351,fd=3))                                                 
+tcp   LISTEN 0      80         127.0.0.1:3306       0.0.0.0:*    users:(("mariadbd",pid=943,fd=87))                                                   
+tcp   LISTEN 0      128          0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=1133,fd=6))                                                       
+tcp   LISTEN 0      5              [::1]:953           [::]:*    users:(("named",pid=944,fd=30))                                                      
+tcp   LISTEN 0      2                  *:3389             *:*    users:(("xrdp",pid=955,fd=13))                                                       
+tcp   LISTEN 0      4096           [::1]:631           [::]:*    users:(("cupsd",pid=3196,fd=6))                                                      
+tcp   LISTEN 0      5               [::]:5902          [::]:*    users:(("Xtigervnc",pid=1118,fd=10))                                                 
+tcp   LISTEN 0      511                *:80               *:*    users:(("apache2",pid=3207,fd=4),("apache2",pid=3141,fd=4),("apache2",pid=1045,fd=4))
+tcp   LISTEN 0      128             [::]:22            [::]:*    users:(("sshd",pid=1133,fd=7))                                                       
+== Erreurs ==
+déc. 30 22:09:46 worstation kernel: RETBleed: WARNING: Spectre v2 mitigation leaves CPU vulnerable to RETBleed attacks, data leaks possible!
+déc. 30 22:09:46 worstation kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+déc. 30 22:09:46 worstation kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+déc. 30 22:09:46 worstation kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+déc. 30 22:09:46 worstation systemd-ssh-generator[275]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+déc. 30 22:09:46 worstation (sd-exec-[267]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+déc. 30 22:09:47 worstation systemd-udevd[354]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+déc. 30 22:09:47 worstation systemd-udevd[354]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+déc. 30 22:10:31 worstation gdm-password][2083]: pam_winbind(gdm-password:auth): request wbcLogonUser failed: WBC_ERR_AUTH_ERROR, PAM error: PAM_USER_UNKNOWN (10), NTSTATUS: NT_STATUS_NO_SUCH_USER, Error message was: The specified account does not exist.
+déc. 30 22:10:39 worstation gdm-password][2101]: pam_winbind(gdm-password:auth): request wbcLogonUser failed: WBC_ERR_AUTH_ERROR, PAM error: PAM_USER_UNKNOWN (10), NTSTATUS: NT_STATUS_NO_SUCH_USER, Error message was: The specified account does not exist.
+déc. 30 22:10:50 worstation gdm-password][2118]: gkr-pam: unable to locate daemon control file
+déc. 30 22:10:51 worstation systemd[2130]: Failed to start app-gnome-xdg\x2duser\x2ddirs-2302.scope - Application launched by gnome-session-binary.
