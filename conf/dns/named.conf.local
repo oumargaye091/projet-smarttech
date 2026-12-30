@@ -8,9 +8,9 @@ zone "1.168.192.in-addr.arpa" {
     file "/etc/bind/db.24";
 };
 
-zone "glsi.lan" {
+zone "glsi.local" {
     type master;
-    file "/etc/bind/zones/db.glsi.lan";
+    file "/etc/bind/zones/db.glsi.local";
 };
 
 zone "56.168.192.in-addr.arpa" {
