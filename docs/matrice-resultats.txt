@@ -1,0 +1,25 @@
+dir01      Direction      LECTURE + ECRITURE
+dir01      Projets        LECTURE SEULE
+dir01      Comptabilite   REFUSE
+dir01      Administratif  LECTURE SEULE
+dir01      Commun         LECTURE + ECRITURE
+compta01   Direction      REFUSE
+compta01   Projets        REFUSE
+compta01   Comptabilite   LECTURE + ECRITURE
+compta01   Administratif  REFUSE
+compta01   Commun         LECTURE + ECRITURE
+admin01    Direction      REFUSE
+admin01    Projets        REFUSE
+admin01    Comptabilite   REFUSE
+admin01    Administratif  LECTURE + ECRITURE
+admin01    Commun         LECTURE + ECRITURE
+support01  Direction      REFUSE
+support01  Projets        REFUSE
+support01  Comptabilite   REFUSE
+support01  Administratif  REFUSE
+support01  Commun         LECTURE + ECRITURE
+dev01      Direction      REFUSE
+dev01      Projets        LECTURE + ECRITURE
+dev01      Comptabilite   REFUSE
+dev01      Administratif  REFUSE
+dev01      Commun         LECTURE + ECRITURE
