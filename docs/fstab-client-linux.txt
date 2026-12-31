@@ -1,0 +1,1 @@
+//projets.glsi.local/Projets /mnt/projets cifs credentials=/root/.smbcredentials,vers=3.0,uid=1000,gid=1000,_netdev,nofail 0 0
