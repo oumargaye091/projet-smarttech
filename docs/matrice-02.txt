@@ -1,0 +1,25 @@
+dev02      Direction      REFUSE
+dev02      Projets        LECTURE + ECRITURE
+dev02      Comptabilite   REFUSE
+dev02      Administratif  REFUSE
+dev02      Commun         LECTURE + ECRITURE
+compta02   Direction      REFUSE
+compta02   Projets        REFUSE
+compta02   Comptabilite   LECTURE + ECRITURE
+compta02   Administratif  REFUSE
+compta02   Commun         LECTURE + ECRITURE
+support02  Direction      REFUSE
+support02  Projets        REFUSE
+support02  Comptabilite   REFUSE
+support02  Administratif  REFUSE
+support02  Commun         LECTURE + ECRITURE
+dir02      Direction      LECTURE + ECRITURE
+dir02      Projets        LECTURE SEULE
+dir02      Comptabilite   REFUSE
+dir02      Administratif  LECTURE SEULE
+dir02      Commun         LECTURE + ECRITURE
+admin02    Direction      REFUSE
+admin02    Projets        REFUSE
+admin02    Comptabilite   REFUSE
+admin02    Administratif  LECTURE + ECRITURE
+admin02    Commun         LECTURE + ECRITURE
